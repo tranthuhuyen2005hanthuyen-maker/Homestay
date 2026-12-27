@@ -1,0 +1,8 @@
+{
+  "name": "HomeStay - Hệ thống đặt phòng khách sạn & homestay",
+  "description": "Hệ thống thông tin đặt phòng khách sạn/homestay trực tuyến với 3 vai trò (Customer, Host, Admin) - Báo cáo chuyên đề tốt nghiệp HTTT Nhóm 13, Khoa CNTT, ĐH Sư phạm Hà Nội.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
